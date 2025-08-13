@@ -1,0 +1,2 @@
+# adilstore-binaries
+all binaries
